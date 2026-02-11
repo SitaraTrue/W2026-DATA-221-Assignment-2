@@ -1,6 +1,6 @@
 # W2026-DATA-221-Assignment-2
 This is a repository for my DATA 221 Assignment 2 Submission.
-All documents, including required .csv and .txt files, are in the master branch. Python files are labeled with their question number.
+All documents, including required .csv and .txt files, are in the main branch. Python files are labeled with their question number.
 
 Question Summary:
 1. Basic text preprocessing and word statistics
